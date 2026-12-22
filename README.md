@@ -27,3 +27,5 @@ Pattern matching catches known tricks and changes; it cannot prove a skill
 safe. Read new or changed skills before trusting them.
 
 Tests: `python3 -m unittest discover -s tests`
+
+MIT License; see LICENSE.
